@@ -27,3 +27,19 @@ import IconSvg from "../../components/assets/IconSvg";
 ```
 
 ----
+
+# 2. Botón o Pressable : _función Button_
+> [!TIP]
+> Componente diseñado para renderizar botones de forma predeterminada conforme al estilo definido para la interfaz de usuario (UI).
+
+## Parámetros:
+
+
+| Parámetro | Descripción |
+| ------------- | ------------- |
+| **_theme_** | Determina el estilo de botón que se desea usar |
+| **_label_** | Usar para definir el Texto del botón | 
+| **_color_** |	Define el color de fondo |
+| **_onPress_** | Acción  al oprimir el botón |
+| **_Icon_** | Nombre del Icono a mostrar dentro del botón (Usar IconSvg) |
+| **_disabled_** | Estado del botón true = activo o false = inactivo |
