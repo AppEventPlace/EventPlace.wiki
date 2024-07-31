@@ -13,7 +13,7 @@
 
 > [!IMPORTANT]
 > Actualmente Existen dos Liberia de iconos en assets **IconSvg** y **LogoSvg**, se debe migrar los iconos de LogoSvg a IconSvg quitando la máscara inicial del Svg. Así mismo es importante verificar que propiedades están disponibles para cada icono por ejemplo la propiedad  Icon_Height no esta habilitada en para todos iconos. 
-----
+
 
 ## Importar componente:
 ```js
@@ -26,4 +26,4 @@ import IconSvg from "../../components/assets/IconSvg";
   <IconSvg theme="LogoSvg" />
 ```
 
-
+----
