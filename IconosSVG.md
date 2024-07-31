@@ -9,14 +9,16 @@
     # Ejemplo   >>>>> ./Buscar.sh  /mnt/c/DevOps/Taller
 ```
 
-### _**Importar componente:**_
+* _**Importar componente:**_
 
 ```js
-    import IconSvg from "../../assets/IconSvg";
+import IconSvg from "../../assets/IconSvg";
+
 ```
-### _** Usar Iconos SVG**_
+* _**Usar IconosSVG:**_ Una vez importe el componente para  visualizar un Icono debe llamar la función e indicar la propiedad `tema = "Nombre del icono que desea visualisar"`
 
 ```js
-# Ejecución
-    Ubuntu:~$ ./Buscar.sh  /mnt/c/DevOps/Taller
+  <IconSvg theme="LogoSvg" />
 ```
+
+
