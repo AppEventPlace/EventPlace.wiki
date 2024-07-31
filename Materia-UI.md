@@ -1,9 +1,9 @@
-# Iconos: _función IconSvg_
+# 1. Iconos: _función IconSvg_
 > [!TIP]
 > Es una función personalizada o biblioteca de iconos en formato SVG. Este componente incluye una lista de iconos definidos para la interfaz de usuario (UI)  de Do-Events-App.
 
 
-## Parámetros:
+## 1.1. Parámetros:
 | Parámetro | Descripción |
 | ------------- | ------------- |
 | **_theme_** |Determina el icono a visualizar en la UI por ejemplo `<IconSvg theme="Facebook" />` --> retorna el icono de Facebook |
