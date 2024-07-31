@@ -21,7 +21,7 @@ import IconSvg from "../../components/assets/IconSvg";
 
 ```
 ## Usar IconosSVG
-Una vez importe el componente para  visualizar un Icono debe llamar la función e indicar la propiedad `tema = "Nombre del icono que desea visualisar"`. Si lo requiere puede especificar el color o tamaño del icono. **_"Verificar que propiedades están disponibles de acuerdo con el `theme` selecionado" _** 
+Una vez importe el componente para  visualizar un Icono debe llamar la función e indicar la propiedad `tema = "Nombre del icono que desea visualisar"`. Si lo requiere puede especificar el color o tamaño del icono. **_"Verificar que propiedades están disponibles de acuerdo con el `theme` selecionado"_** 
 
 
 ```js
