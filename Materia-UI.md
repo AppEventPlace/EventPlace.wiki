@@ -4,12 +4,15 @@
 
 
 ## Parámetros:
+
+
 | Parámetro | Descripción |
 | ------------- | ------------- |
 | **_theme_** |Determina el icono a visualizar en la UI por ejemplo `<IconSvg theme="Facebook" />` --> retorna el icono de Facebook |
 | **_IconColor_**| Especifica el color de un Icono a visualizar en la UI ejemplo `<IconSvg theme="Icon_Wall" IconColor="Icon_Wall" />"` --> retorna el icono Wall en color negro|
 | **_Icon_Height_** | Altura del icono ejemplo `<IconSvg theme="Icon_Wall" IconColor="Icon_Wall" Icon_Height= 25 Icon_width= 25 />` --> Se debe usar esta propiedad en conjunto con Icon_width | 
 | **_Icon_width_** | Acho del icono ejemplo `<IconSvg theme="Icon_Wall" IconColor="Icon_Wall" Icon_Height= 25 Icon_width= 25 />` --> Se debe usar esta propiedad en conjunto con Icon_Height| 
+
 
 > [!IMPORTANT]
 > Actualmente Existen dos Liberia de iconos en assets **IconSvg** y **LogoSvg**, se debe migrar los iconos de LogoSvg a IconSvg quitando la máscara inicial del Svg. Así mismo es importante verificar que propiedades están disponibles para cada icono por ejemplo la propiedad  Icon_Height no esta habilitada en para todos iconos. 
@@ -45,3 +48,25 @@ Una vez importe el componente para  visualizar un Icono debe llamar la función 
 | **_onPress_** | Acción  al oprimir el botón |
 | **_Icon_** | Nombre del Icono a mostrar dentro del botón (Usar [IconSvg](https://github.com/AppEventPlace/EventPlace/wiki/Materia-UI#1-iconos-funci%C3%B3n-iconsvg)) |
 | **_disabled_** | Estado del botón true = activo o false = inactivo |
+
+
+## Importar componente:
+```js
+import Button from "../../components/CommonComponents/Button";
+```
+## Usar Button 
+Una vez importe el componente para  visualizar el botón de acuerdo con estilo definido, debe llamar la función e indicar la propiedad `tema = "Nombre del estilo para el boton"`. Si lo requiere puede especificar el color o  cualquier otra propiedad **_"Verificar que Props están disponibles para el estilo definido `theme`** 
+
+
+```js
+<View style={CommonStyles.BotonContainer_1}>
+  <Button
+    label="Crear cuenta"
+    color={Color_Button.Secondary}
+    theme="StyleBoton_1"
+    onPress={() => navigation.navigate("CreateAccount")}
+  />
+</View>;
+```
+
+----
