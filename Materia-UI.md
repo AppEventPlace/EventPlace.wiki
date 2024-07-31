@@ -41,5 +41,5 @@ import IconSvg from "../../components/assets/IconSvg";
 | **_label_** | Usar para definir el Texto del botón | 
 | **_color_** |	Define el color de fondo |
 | **_onPress_** | Acción  al oprimir el botón |
-| **_Icon_** | Nombre del Icono a mostrar dentro del botón (Usar IconSvg) |
+| **_Icon_** | Nombre del Icono a mostrar dentro del botón (Usar [IconSvg](https://github.com/AppEventPlace/EventPlace/wiki/Materia-UI#1-iconos-funci%C3%B3n-iconsvg)) |
 | **_disabled_** | Estado del botón true = activo o false = inactivo |
