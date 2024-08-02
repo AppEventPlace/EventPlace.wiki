@@ -42,12 +42,16 @@ Una vez importe el componente para  visualizar un Icono debe llamar la función 
 
 | Parámetro | Descripción |
 | ------------- | ------------- |
-| **_theme_** | Determina el estilo de botón que se desea usar |
-| **_label_** | Usar para definir el Texto del botón | 
-| **_color_** |	Define el color de fondo |
-| **_onPress_** | Acción  al oprimir el botón |
-| **_Icon_** | Nombre del Icono a mostrar dentro del botón (Usar [IconSvg](https://github.com/AppEventPlace/EventPlace/wiki/Materia-UI#1-iconos-funci%C3%B3n-iconsvg)) |
+| **_theme_** | Determina el estilo de botón que se desee usar ejemplo  `<Button theme="StyleBoton_1"/>` --> retorna un botón con el estilo definido para el tema **_StyleBoton_1_** "Botón principal". | 
+| **_label_** | Define el Texto o titulo presente en el botón ejemplo `<Button label="Crear cuenta" theme="StyleBoton_1"/>` --> retorna un botón con el estilo definido para el tema **_StyleBoton_1_** "Botón principal" con el texto _**Crear cuenta**_. | 
+| **_color_** |	Define el color de fondo ejemplo `<Button label="Crear cuenta" color={Color_Button.Secondary} theme="StyleBoton_1"} />` --> Retorna las propiedaes definidas con anterioridad y adiciona un color de fondo `Color_Button.Secondar={ Primary: "#F4F5FE"}`.|
+| **_onPress_** | Acción  al oprimir el botón ejemplo <`Button label="Crear cuenta" color={Color_Button.Secondary} theme="StyleBoton_1" onPress={() => navigation.navigate("CreateAccount")} />` --> Al presionar el botón `onPress` se ejecuta la acción para navegar entre patallas.|
+| **_Icon_** | Nombre del Icono a mostrar dentro del botón (Usar [IconSvg](https://github.com/AppEventPlace/EventPlace/wiki/Materia-UI#1-iconos-funci%C3%B3n-iconsvg)) ejemplo` <Boton theme="IconPressable" Icon="Google" color="#FFFFFF" /> ` --> Crea un botón con el icono de **_Gogle_ ** y de termina el dolor de fondo **_banco_**. |
 | **_disabled_** | Estado del botón true = activo o false = inactivo |
+
+
+> [!IMPORTANT]
+> Actualmente Existen dos Liberáis para invocar botones **Button**, por esta razon es necesario unificar las librerías y verificar que propiedades están disponibles para theme. 
 
 
 ## Importar componente:
@@ -57,7 +61,7 @@ import Button from "../../components/CommonComponents/Button";
 ## Usar Button 
 Una vez importe el componente para  visualizar el botón de acuerdo con estilo definido, debe llamar la función e indicar la propiedad `tema = "Nombre del estilo para el boton"`. Si lo requiere puede especificar el color o  cualquier otra propiedad **_"Verificar que Props están disponibles para el estilo definido `theme`** 
 
-
+**_Nota_**: _Button abarca el 100% del acho y alto definido para el contenedor principal. Si requiere ajustar la perspectiva es necesario incorporar un `<View style={"dimensiones del botón"}>`,_
 ```js
 <View style={CommonStyles.BotonContainer_1}>
   <Button
