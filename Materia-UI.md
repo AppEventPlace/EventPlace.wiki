@@ -119,7 +119,7 @@ import BackCheckron from "../../components/CommonComponents/BackCheckron";
 
 
 ## 3.2 Usar BackCheckron 
-Una vez importe el componente para  visualizar el botón de acuerdo con estilo definido, debe llamar la función e indicar la propiedad `tema = "Nombre del estilo para el boton"`. Si lo requiere puede especificar el color o  cualquier otra propiedad **_"Verificar que Props están disponibles para el estilo definido `theme`**.
+Una vez importe el componente para  visualizar el botón, debe invocar la función, _BackCheckron  abarca el 100% del acho definido para el contenedor principal. Si requiere ajustar la perspectiva es necesario incorporar un `<View style={"dimensiones del botón"}>`._.
 
 
 
