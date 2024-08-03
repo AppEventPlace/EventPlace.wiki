@@ -3,7 +3,7 @@
 > Es una función personalizada o biblioteca de iconos en formato SVG. Este componente incluye una lista de iconos definidos para la interfaz de usuario (UI)  de Do-Events-App.
 
 
-## Parámetros:
+## 1.1 Parámetros:
 
 
 | Parámetro | Descripción |
@@ -18,12 +18,12 @@
 > Actualmente Existen dos Liberia de iconos en assets **IconSvg** y **LogoSvg**, se debe migrar los iconos de LogoSvg a IconSvg quitando la máscara inicial del Svg. Así mismo es importante verificar que propiedades están disponibles para cada icono por ejemplo la propiedad  Icon_Height no esta habilitada en para todos iconos. 
 
 
-## Importar componente:
+## 1.2 Importar componente:
 ```js
 import IconSvg from "../../components/assets/IconSvg";
 
 ```
-## Usar IconosSVG
+## 1.3 Usar IconosSVG
 Una vez importe el componente para  visualizar un Icono debe llamar la función e indicar la propiedad `tema = "Nombre del icono que desea visualisar"`. Si lo requiere puede especificar el color o tamaño del icono. **_"Verificar que propiedades están disponibles de acuerdo con el `theme` selecionado"_** 
 
 
@@ -37,7 +37,7 @@ Una vez importe el componente para  visualizar un Icono debe llamar la función 
 > [!TIP]
 > Componente diseñado para renderizar botones de forma predeterminada conforme al estilo definido para la interfaz de usuario (UI).
 
-## Parámetros:
+## 2.1 Parámetros:
 
 
 | Parámetro | Descripción |
@@ -54,14 +54,20 @@ Una vez importe el componente para  visualizar un Icono debe llamar la función 
 > Actualmente Existen dos Liberáis para invocar botones **Button**, por esta razon es necesario unificar las librerías y verificar que propiedades están disponibles para theme. 
 
 
-## Importar componente:
+## 2.2 Importar componente:
 ```js
 import Button from "../../components/CommonComponents/Button";
 ```
-## Usar Button 
+
+
+## 2.3 Usar Button 
 Una vez importe el componente para  visualizar el botón de acuerdo con estilo definido, debe llamar la función e indicar la propiedad `tema = "Nombre del estilo para el boton"`. Si lo requiere puede especificar el color o  cualquier otra propiedad **_"Verificar que Props están disponibles para el estilo definido `theme`** 
 
-**_Nota_**: _Button abarca el 100% del acho y alto definido para el contenedor principal. Si requiere ajustar la perspectiva es necesario incorporar un `<View style={"dimensiones del botón"}>`,_
+
+**_Nota_**: _Button abarca el 100% del acho y alto definido para el contenedor principal. Si requiere ajustar la perspectiva es necesario incorporar un `<View style={"dimensiones del botón"}>`._
+
+
+
 ```js
 <View style={CommonStyles.BotonContainer_1}>
   <Button
@@ -73,4 +79,52 @@ Una vez importe el componente para  visualizar el botón de acuerdo con estilo d
 </View>;
 ```
 
+
 ----
+
+
+# 3. BackCheckron (Retroceder)
+> [!TIP]
+>  Este componente par la interfaz de usuario (UI) Do-Events-App, permite invocar un botón e icono para retroceder a la pantalla anterior. Por defecto el Icono esta definido como `theme="BackCheckron"` y la acción se determina como` onPress={() => navigation.goBack()`. 
+
+```js
+import Button from "./Button";
+
+const BackCheckron = ({ navigation }) => {
+  return (
+    <View style={styles.HeaderContainer}>
+      <Button
+        theme="BackCheckron"
+        label="Atras"
+        onPress={() => navigation.goBack()}
+      />
+    </View>
+  );
+};
+
+const styles = StyleSheet.create({
+  HeaderContainer: {
+    height: 25,
+    width: "100%",
+  },
+});
+export default BackCheckron;
+```
+
+## 3.1 Importar componente:
+
+```js
+import BackCheckron from "../../components/CommonComponents/BackCheckron";
+```
+
+
+## 3.2 Usar BackCheckron 
+Una vez importe el componente para  visualizar el botón de acuerdo con estilo definido, debe llamar la función e indicar la propiedad `tema = "Nombre del estilo para el boton"`. Si lo requiere puede especificar el color o  cualquier otra propiedad **_"Verificar que Props están disponibles para el estilo definido `theme`**.
+
+
+
+```js
+<View style={CommonSpacingStyles.VerticalSpacing_10_16}>
+  <BackCheckron navigation={navigation} />
+</View>
+```
