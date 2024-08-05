@@ -1,10 +1,10 @@
-# 1. Estilos comunes (CommonStyles)
+# Estilos comunes (CommonStyles)
 
 > [!TIP]
 > Es un conjunto de estilos comunes que determina márgenes, colores, formatos de texto, entre otros aspectos de diseño, que se usan de manera reiterada. El objetivo de este componente es estandarizar el diseño y las propiedades de los componentes comunes, para obtener una forma sencilla y adaptativa de diseño a lo largo del tiempo.
 
 
-## 1.1 Colors
+## 1. Colors
 
 El objeto Colors es una lista definida con los atributos de color establecidos para Do Event App.
 De acuerdo a las necesidades ajustar el objeto de color para agregar nuevos atributos, teniendo en cuenta el diseño establecido en Figma.
@@ -37,7 +37,7 @@ export const Colors = {
 > [!IMPORTANT]
 > **_Recomendación:_** Validar que cada propiedad de color sea única e irrepetible, el objetivo es evitar la redundancia en declaraciones con el mismo atributo de color. 
 
-## 1.2 Importar lista de colores:
+## 1.1 Importar lista de colores:
 
 
 ```js
@@ -45,7 +45,7 @@ import {Colors} from "../../components/CommonStyles/CommonStyles";
 ```
 
 
-## 1.3 Usar Colors -> CommonStyles
+## 1.2 Usar Colors -> CommonStyles
 Después de importar este atributo puede invocar la lista de colores, especificando la propiedad de color que desea utilizar, por ejemplo `Colors.Primary`.
 
 
@@ -59,3 +59,5 @@ Para el ejemplo se define rl color de fondo para el área segura _**"SafeAreaVie
 
 -----
 
+
+## 2. Tamaño de texto: FontSizes
