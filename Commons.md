@@ -44,8 +44,18 @@ export const Colors = {
 import {Colors} from "../../components/CommonStyles/CommonStyles";
 ```
 
+
+## 1.3 Usar Colors -> CommonStyles
+Después de importar este atributo puede invocar la lista de colores, especificando la propiedad de color que desea utilizar, por ejemplo `Colors.Primary`.
+
+
 ```js
 <SafeAreaView
   style={[styles.AreaView, { backgroundColor: Colors.Primary }]}
 />
 ```
+Para el ejemplo se define rl color de fondo para el área segura _**"SafeAreaView"**_ de un dispositivo móvil `Primary = "#F4F5FE"`.
+
+
+-----
+
