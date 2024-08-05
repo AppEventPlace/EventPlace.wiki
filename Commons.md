@@ -188,7 +188,7 @@ import CommonStyles, {
 
 
 ### 2.2. Usar CommonStyles -> CommonStyles
-Después de importar este atributo de tamaño, es necesario especificar la propiedad desea utilizar, por ejemplo `extraLarge`.
+Después de importar esta función, puede llamar los patrones de diseño requeridos para IU, Ejemplo:
 
 
 ```js
@@ -210,6 +210,6 @@ Después de importar este atributo de tamaño, es necesario especificar la propi
         .
  </SafeAreaView>
 ```
-Usar FontSizes  para crear los estilos de texto en **_CommonTextStyles_**, se recomienda tener presente el diseño en Figma antes de crear un modelo o estilo de texto.
+CommonStyles proporciona un conjunto de patrones. Simplemente debe invocar el estilo requerido. De esta manera se evita tener que definir cada uno de los atributos de forma particular y reiterada. Cualquier ajuste en los patrones de diseño, se vera reflejado en todas las importaciones. 
 
 -----
