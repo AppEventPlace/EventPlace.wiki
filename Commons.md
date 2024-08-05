@@ -66,6 +66,7 @@ El objeto FontSizes es una lista definida con los atributos tamaño de texto def
 De acuerdo a las necesidades ajustar el objeto **_FontSizes_** para agregar nuevos atributos, teniendo en cuenta el diseño establecido en Figma.
 
 ```js
+export const FontSizes = {
   extrasmall: 10,
   // Small
   small: 12,
@@ -83,4 +84,9 @@ De acuerdo a las necesidades ajustar el objeto **_FontSizes_** para agregar nuev
   .
   .
   // --> {Agregar paleta de colores según se requiera}
+};
 ```
+
+
+> [!IMPORTANT]
+> **_Recomendación:_** Validar que cada propiedad de color sea única e irrepetible, el objetivo es evitar la redundancia en declaraciones con el mismo atributo de color. 
