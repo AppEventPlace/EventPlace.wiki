@@ -110,8 +110,7 @@ Después de importar este atributo puede invocar la lista de colores, especifica
     lineHeight: 29,
     color: Colors.NightBlue_800,
     letterSpacing: 0.01,
-  },
-/>
+  }
 ```
 Para el ejemplo se define rl color de fondo para el área segura _**"SafeAreaView"**_ de un dispositivo móvil `Primary = "#F4F5FE"`.
 
