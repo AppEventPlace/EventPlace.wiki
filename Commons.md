@@ -171,3 +171,45 @@ const CommonStyles = StyleSheet.create({
 
 export default CommonStyles;
 ```
+
+> [!IMPORTANT]
+> **_Recomendación:_** Evitar la redundancia en declaraciones de patrones de diseño, el propósito es tener una estructura flexible, estandarizada y de uso reiterado. 
+
+## 2.1. Importar lista de colores:
+
+
+```js
+// --> Importar estilos comunes
+import CommonStyles, {
+  Colors,
+  TexColor,
+} from "../../components/CommonStyles/CommonStyles";
+```
+
+
+### 2.2. Usar CommonStyles -> CommonStyles
+Después de importar este atributo de tamaño, es necesario especificar la propiedad desea utilizar, por ejemplo `extraLarge`.
+
+
+```js
+<SafeAreaView
+      style={[styles.AreaView, { backgroundColor: Colors.Primary }]}>
+      <View style={styles.LogoContainer}>
+        <IconSvg theme="LogoSvg" />
+      </View>
+      <View style={styles.Container}>
+        <View style={[CommonStyles.SubContainer, { height: 79 }]}>
+          <Text style={CommonStyles.TexContainer}>Correo electrónico</Text>
+          <TextInput
+            placeholder="Ingresa tu correo electrónico"
+            style={CommonStyles.TexInput}
+          />
+        </View>
+        .
+        .
+        .
+ </SafeAreaView>
+```
+Usar FontSizes  para crear los estilos de texto en **_CommonTextStyles_**, se recomienda tener presente el diseño en Figma antes de crear un modelo o estilo de texto.
+
+-----
