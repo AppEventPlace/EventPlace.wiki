@@ -4,7 +4,7 @@
 > Es un conjunto de estilos comunes que determina márgenes, colores, formatos de texto, entre otros aspectos de diseño, que se usan de manera reiterada. El objetivo de este componente es estandarizar el diseño y las propiedades de los componentes comunes, para obtener una forma sencilla y adaptativa de diseño a lo largo del tiempo.
 
 
-## 1. Colors
+# 1. Colors
 
 El objeto Colors es una lista definida con los atributos de color establecidos para Do Event App.
 De acuerdo a las necesidades ajustar el objeto de color para agregar nuevos atributos, teniendo en cuenta el diseño establecido en Figma.
@@ -54,13 +54,13 @@ Después de importar este atributo puede invocar la lista de colores, especifica
   style={[styles.AreaView, { backgroundColor: Colors.Primary }]}
 />
 ```
-Para el ejemplo se define rl color de fondo para el área segura _**"SafeAreaView"**_ de un dispositivo móvil `Primary = "#F4F5FE"`.
+Para el ejemplo se define el color de fondo para el área segura _**"SafeAreaView"**_ de un dispositivo móvil `Primary = "#F4F5FE"`.
 
 
 -----
 
 
-## 2. Tamaño de texto: FontSizes
+# 2. Tamaño de texto: FontSizes
 
 El objeto FontSizes es una lista definida con los atributos tamaño de texto definidos para Do Event App.
 De acuerdo a las necesidades ajustar el objeto **_FontSizes_** para agregar nuevos atributos, teniendo en cuenta el diseño establecido en Figma.
@@ -99,8 +99,8 @@ import { Colors, FontSizes } from "./CommonStyles";
 ```
 
 
-## 2.2. Usar FontSizes -> CommonStyles
-Después de importar este atributo puede invocar la lista de colores, especificando la propiedad de color que desea utilizar, por ejemplo `FontSizes.extraLarge`.
+### 2.2. Usar FontSizes -> CommonStyles
+Después de importar este atributo de tamaño, es necesario especificar la propiedad desea utilizar, por ejemplo `extraLarge`.
 
 
 ```js
@@ -112,7 +112,62 @@ Después de importar este atributo puede invocar la lista de colores, especifica
     letterSpacing: 0.01,
   }
 ```
-Para el ejemplo se define rl color de fondo para el área segura _**"SafeAreaView"**_ de un dispositivo móvil `Primary = "#F4F5FE"`.
-
+Usar FontSizes  para crear los estilos de texto en **_CommonTextStyles_**, se recomienda tener presente el diseño en Figma antes de crear un modelo o estilo de texto.
 
 -----
+
+# 3. CommonStyles
+
+Es objeto de estilos comunes que determina márgenes, colores, formatos de texto, entre otros aspectos de diseño. Depende  **_FontSizes y Colors_** para crear patrones de diseño estandarizados. 
+
+```js
+const CommonStyles = StyleSheet.create({
+  // --> Estilo definido para <SafeAreaView>
+  AreaView: {
+    flex: 1,
+    paddingTop: 30,
+  },
+
+  // --> Estilo definido para <ScrollView>
+  ScrollView: {
+    flex: 1,
+    width: "100%",
+  },
+
+  // --> Contenedro principal
+  FullContainer: {
+    backgroundColor: Colors.Primary,
+    width: "100%",
+    maxWidth: 800, //Esto evita que tome toda la pantalla
+    alignSelf: "center",
+    paddingHorizontal: 16,
+  },
+  // --> Contenedor Flexible de fondo blanco (Alto y ancho adaptativo)
+  container: {
+    rowGap: 24,
+    width: "100%",
+    alignSelf: "center",
+    alignItems: "center",
+    paddingHorizontal: 16,
+    paddingVertical: 24,
+    backgroundColor: Colors.Blanco,
+    // Android
+    elevation: 5,
+    // iOS
+    shadowColor: "#000", // -->  Sombra
+    shadowOffset: {
+      width: 0,
+      height: 3,
+    },
+    shadowOpacity: 0.27,
+    shadowRadius: 4.65,
+    borderRadius: 12,
+  },
+  .
+  .
+  .
+  // --> {Agregar paleta de colores según se requiera}
+});
+
+export default CommonStyles;
+```
