@@ -175,7 +175,7 @@ export default CommonStyles;
 > [!IMPORTANT]
 > **_Recomendación:_** Evitar la redundancia en declaraciones de patrones de diseño, el propósito es tener una estructura flexible, estandarizada y de uso reiterado. 
 
-## 2.1. Importar lista de colores:
+## 3.1. Importar lista de colores:
 
 
 ```js
@@ -187,7 +187,7 @@ import CommonStyles, {
 ```
 
 
-### 2.2. Usar CommonStyles -> CommonStyles
+### 3.2. Usar CommonStyles -> CommonStyles
 Después de importar esta función, puede llamar los patrones de diseño requeridos para IU, Ejemplo:
 
 
@@ -213,3 +213,5 @@ Después de importar esta función, puede llamar los patrones de diseño requeri
 CommonStyles proporciona un conjunto de patrones. Simplemente debe invocar el estilo requerido. De esta manera se evita tener que definir cada uno de los atributos de forma particular y reiterada. Cualquier ajuste en los patrones de diseño, se vera reflejado en todas las importaciones. 
 
 -----
+
+
