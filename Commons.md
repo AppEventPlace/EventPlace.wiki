@@ -41,5 +41,11 @@ export const Colors = {
 
 
 ```js
-import {Colors,} from "../../components/CommonStyles/CommonStyles";
+import {Colors} from "../../components/CommonStyles/CommonStyles";
+```
+
+```js
+<SafeAreaView
+  style={[styles.AreaView, { backgroundColor: Colors.Primary }]}
+/>
 ```
