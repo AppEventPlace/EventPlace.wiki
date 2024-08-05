@@ -30,14 +30,14 @@ export const Colors = {
   .
   .
   .
-  --> {Agregar paleta de colores según se requiera}
+  // --> {Agregar paleta de colores según se requiera}
 };
 ```
 
 > [!IMPORTANT]
 > **_Recomendación:_** Validar que cada propiedad de color sea única e irrepetible, el objetivo es evitar la redundancia en declaraciones con el mismo atributo de color. 
 
-## 1.1 Importar lista de colores:
+## 1.1. Importar lista de colores:
 
 
 ```js
@@ -45,7 +45,7 @@ import {Colors} from "../../components/CommonStyles/CommonStyles";
 ```
 
 
-## 1.2 Usar Colors -> CommonStyles
+## 1.2. Usar Colors -> CommonStyles
 Después de importar este atributo puede invocar la lista de colores, especificando la propiedad de color que desea utilizar, por ejemplo `Colors.Primary`.
 
 
@@ -61,3 +61,26 @@ Para el ejemplo se define rl color de fondo para el área segura _**"SafeAreaVie
 
 
 ## 2. Tamaño de texto: FontSizes
+
+El objeto FontSizes es una lista definida con los atributos tamaño de texto definidos para Do Event App.
+De acuerdo a las necesidades ajustar el objeto **_FontSizes_** para agregar nuevos atributos, teniendo en cuenta el diseño establecido en Figma.
+
+```js
+  extrasmall: 10,
+  // Small
+  small: 12,
+  small_13: 13,
+  small_14: 14,
+  small_15: 15,
+  // Medium
+  medium: 16,
+  medium_17: 17,
+  medium_18: 18,
+  medium_19: 19,
+  // Large
+  large: 20,
+  .
+  .
+  .
+  // --> {Agregar paleta de colores según se requiera}
+```
