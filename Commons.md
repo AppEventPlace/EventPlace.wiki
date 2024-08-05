@@ -1,0 +1,37 @@
+# 1. Estilos comunes (CommonStyles)
+
+> [!TIP]
+> Es un conjunto de estilos comunes que determina márgenes, colores, formatos de texto, entre otros aspectos de diseño, que se usan de manera reiterada. El objetivo de este componente es estandarizar el diseño y las propiedades de los componentes comunes, para obtener una forma sencilla y adaptativa de diseño a lo largo del tiempo.
+
+
+## 1.1 Colors
+
+
+```js
+export const Colors = {
+  // -->
+  Primary: "#F4F5FE",
+  TexColor: "#0F172A",
+  Placeholder: "#72767A",
+  Line: "#A1A5A9",
+  FondoPressed: "#E3E2FC",
+  // --> NightBlue
+  NightBlue_200: "#E9EAFE",
+  NightBlue_300: "#D0D4FC",
+  NightBlue_400: "#B5BBFB",
+  NightBlue_500: "#949DF9",
+  NightBlue_600: "#6979F8",
+  NightBlue_700: "#5E6CDE",
+  NightBlue_800: "#515EC0",
+
+  // --> Azul
+  Azul_Facebook: "#1877F2",
+  .
+  .
+  .
+  --> {Agregar paleta de colores según se requiera}
+};
+```
+
+> [!IMPORTANT]
+> **_Recomendación:_** Validar que cada propiedad de color, sea única e irrepetible, el objetivo es evitar la redundancia en declaraciones con el mismo atributo de color. 
