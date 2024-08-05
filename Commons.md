@@ -215,3 +215,100 @@ CommonStyles proporciona un conjunto de patrones. Simplemente debe invocar el es
 -----
 
 
+# 4. Estilos o patrones de texto CommonTextStyles
+
+Es objeto de estilos comunes que determina márgenes, colores, formatos de texto, entre otros aspectos de diseño. Depende  **_FontSizes y Colors_** para crear patrones de diseño estandarizados. 
+
+```js
+const CommonStyles = StyleSheet.create({
+  // --> Estilo definido para <SafeAreaView>
+  AreaView: {
+    flex: 1,
+    paddingTop: 30,
+  },
+
+  // --> Estilo definido para <ScrollView>
+  ScrollView: {
+    flex: 1,
+    width: "100%",
+  },
+
+  // --> Contenedro principal
+  FullContainer: {
+    backgroundColor: Colors.Primary,
+    width: "100%",
+    maxWidth: 800, //Esto evita que tome toda la pantalla
+    alignSelf: "center",
+    paddingHorizontal: 16,
+  },
+  // --> Contenedor Flexible de fondo blanco (Alto y ancho adaptativo)
+  container: {
+    rowGap: 24,
+    width: "100%",
+    alignSelf: "center",
+    alignItems: "center",
+    paddingHorizontal: 16,
+    paddingVertical: 24,
+    backgroundColor: Colors.Blanco,
+    // Android
+    elevation: 5,
+    // iOS
+    shadowColor: "#000", // -->  Sombra
+    shadowOffset: {
+      width: 0,
+      height: 3,
+    },
+    shadowOpacity: 0.27,
+    shadowRadius: 4.65,
+    borderRadius: 12,
+  },
+  .
+  .
+  .
+  // --> {Agregar paleta de colores según se requiera}
+});
+
+export default CommonStyles;
+```
+
+> [!IMPORTANT]
+> **_Recomendación:_** Evitar la redundancia en declaraciones de patrones de diseño, el propósito es tener una estructura flexible, estandarizada y de uso reiterado. 
+
+## 3.1. Importar lista de colores:
+
+
+```js
+// --> Importar estilos comunes
+import CommonStyles, {
+  Colors,
+  TexColor,
+} from "../../components/CommonStyles/CommonStyles";
+```
+
+
+### 3.2. Usar CommonStyles -> CommonStyles
+Después de importar esta función, puede llamar los patrones de diseño requeridos para IU, Ejemplo:
+
+
+```js
+<SafeAreaView
+      style={[styles.AreaView, { backgroundColor: Colors.Primary }]}>
+      <View style={styles.LogoContainer}>
+        <IconSvg theme="LogoSvg" />
+      </View>
+      <View style={styles.Container}>
+        <View style={[CommonStyles.SubContainer, { height: 79 }]}>
+          <Text style={CommonStyles.TexContainer}>Correo electrónico</Text>
+          <TextInput
+            placeholder="Ingresa tu correo electrónico"
+            style={CommonStyles.TexInput}
+          />
+        </View>
+        .
+        .
+        .
+ </SafeAreaView>
+```
+CommonStyles proporciona un conjunto de patrones. Simplemente debe invocar el estilo requerido. De esta manera se evita tener que definir cada uno de los atributos de forma particular y reiterada. Cualquier ajuste en los patrones de diseño, se vera reflejado en todas las importaciones. 
+
+-----
