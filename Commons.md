@@ -6,10 +6,11 @@
 
 ## 1.1 Colors
 
+El objeto Colors es una lista definida con los atributos de color establecidos para Do Event App.
+De acuerdo a las necesidades ajustar el objeto de color para agregar nuevos atributos, teniendo en cuenta el diseño establecido en Figma.
 
 ```js
 export const Colors = {
-  // -->
   Primary: "#F4F5FE",
   TexColor: "#0F172A",
   Placeholder: "#72767A",
@@ -34,4 +35,11 @@ export const Colors = {
 ```
 
 > [!IMPORTANT]
-> **_Recomendación:_** Validar que cada propiedad de color, sea única e irrepetible, el objetivo es evitar la redundancia en declaraciones con el mismo atributo de color. 
+> **_Recomendación:_** Validar que cada propiedad de color sea única e irrepetible, el objetivo es evitar la redundancia en declaraciones con el mismo atributo de color. 
+
+## 1.2 Importar lista de colores:
+
+
+```js
+import {Colors,} from "../../components/CommonStyles/CommonStyles";
+```
