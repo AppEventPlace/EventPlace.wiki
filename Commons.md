@@ -89,4 +89,31 @@ export const FontSizes = {
 
 
 > [!IMPORTANT]
-> **_Recomendación:_** Validar que cada propiedad de color sea única e irrepetible, el objetivo es evitar la redundancia en declaraciones con el mismo atributo de color. 
+> **_Recomendación:_** Validar que cada propiedad de tamaño para el texto sea única e irrepetible, el objetivo es evitar la redundancia en declaraciones con el mismo atributo de tamaño. 
+
+## 2.1. Importar lista de colores:
+
+
+```js
+import { Colors, FontSizes } from "./CommonStyles";
+```
+
+
+## 2.2. Usar FontSizes -> CommonStyles
+Después de importar este atributo puede invocar la lista de colores, especificando la propiedad de color que desea utilizar, por ejemplo `FontSizes.extraLarge`.
+
+
+```js
+  Heding_H5: {
+    fontWeight: "700",
+    fontSize: FontSizes.extraLarge,
+    lineHeight: 29,
+    color: Colors.NightBlue_800,
+    letterSpacing: 0.01,
+  },
+/>
+```
+Para el ejemplo se define rl color de fondo para el área segura _**"SafeAreaView"**_ de un dispositivo móvil `Primary = "#F4F5FE"`.
+
+
+-----
